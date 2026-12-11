@@ -248,19 +248,18 @@ class ColorThemeExtension extends ThemeExtension<ColorThemeExtension> {
 class MyTheme {
   MyTheme._();
 
-  static const Color grayBg = Color(0xFFEFEFF2);
-  static const Color accent = Color(0xFF0071FF);
-  static const Color accent50 = Color(0x770071FF);
-  static const Color accent80 = Color(0xAA0071FF);
-  static const Color canvasColor = Color(0xFF212121);
-  static const Color border = Color(0xFFCCCCCC);
-  static const Color idColor = Color(0xFF00B6F0);
-  static const Color darkGray = Color.fromARGB(255, 148, 148, 148);
-  static const Color cmIdColor = Color(0xFF21790B);
-  static const Color dark = Colors.black87;
-  static const Color button = Color(0xFF2C8CFF);
-  static const Color hoverBorder = Color(0xFF999999);
-
+    static const Color grayBg = Color(0xFFF5F5F6);      // S2 Surface
+  static const Color accent = Color(0xFFB5521A);      // S2 Orange dark
+  static const Color accent50 = Color(0x77B5521A);    // Orange dark, 47%
+  static const Color accent80 = Color(0xAAB5521A);    // Orange dark, 67%
+  static const Color canvasColor = Color(0xFF232326); // S2 Anthracite
+  static const Color border = Color(0xFFDCDCDE);      // S2 Line
+  static const Color idColor = Color(0xFFB5521A);     // S2 Orange dark
+  static const Color darkGray = Color(0xFF939498);    // S2 Grey
+  static const Color cmIdColor = Color(0xFFB5521A);   // S2 Orange dark
+  static const Color dark = Color(0xFF2B2B2E);        // S2 Ink
+  static const Color button = Color(0xFFB5521A);      // S2 Orange dark
+  static const Color hoverBorder = Color(0xFF939498); // S2 Grey
   // ListTile
   static const ListTileThemeData listTileTheme = ListTileThemeData(
     shape: RoundedRectangleBorder(
@@ -1321,7 +1320,7 @@ Color? _msgboxColor(String type) {
   if (type.contains("error") || type == "re-input-password") {
     return Color(0xFFE04F5F);
   }
-  return Color(0xFF2C8CFF);
+  return Color(0xFFB5521A);
 }
 
 Widget msgboxIcon(String type) {
